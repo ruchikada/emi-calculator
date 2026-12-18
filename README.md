@@ -1,5 +1,7 @@
 # Loan EMI calculator
 
+[View deployed project](https://emi-calculator-livid-zeta.vercel.app/)
+
 A small React calculator for fixed-rate, monthly amortizing loans. It validates the principal, annual percentage rate and tenure, and displays the estimated EMI, total interest and total repayment.
 
 ## Run locally
