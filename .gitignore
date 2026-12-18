@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test/
+tests/
+skills/
+.agents/
+.codex/
+AGENTS.md
+SKILL.md
